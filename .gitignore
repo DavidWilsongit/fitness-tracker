@@ -1,0 +1,29 @@
+## Visual Studio Build Results
+[Dd]ebug/
+[Release]/
+x64/
+x86/
+bin/
+obj/
+
+## Visual Studio Personal Settings & Cache
+.vs/
+*.user
+*.userosscache
+*.sln.docstates
+
+## VS Code Settings
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+.history/
+
+## macOS System Files
+.DS_Store
+*.swp
+
+## .NET Core / .NET 5+ 
+project.lock.json
+project.fragment.lock.json
+artifacts/
